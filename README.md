@@ -26,6 +26,24 @@ This project focuses on analyzing Amazon e-commerce sales data using SQL and Mic
 | Total States | 28 |
 
 ## SQL Analysis
+
+## SQL Queries – 25 Analysis Steps
+
+I performed 25 SQL analysis steps using PostgreSQL.
+
+[Click here to view all 25 SQL queries](./amazon_sales_analysis.sql)
+
+Topics covered:
+- Sales and Revenue Analysis
+- Category-wise Sales
+- State-wise Revenue
+- Monthly and Quarterly Trends
+- Top 10 Products and Customers
+- Payment Method Analysis
+- Delivery Status Analysis
+- Customer Review Analysis
+- Repeat Customer Analysis
+- Final Business Summary
 Performed 25 SQL analysis steps, including:
 - Overall sales performance
 - Category-wise sales analysis
